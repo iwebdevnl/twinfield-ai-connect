@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "twinfield": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp-twinfield.iwebdevelopment.com"]
+    }
+  }
+}

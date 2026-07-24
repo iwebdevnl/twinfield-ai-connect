@@ -1,0 +1,11 @@
+{
+  "name": "iwebdevnl-twinfield",
+  "owner": { "name": "iWebDevelopment", "email": "support@iwebdevelopment.com" },
+  "plugins": [
+    {
+      "name": "twinfield",
+      "source": "./plugins/twinfield",
+      "description": "Twinfield AI Connect: Twinfield via MCP"
+    }
+  ]
+}
