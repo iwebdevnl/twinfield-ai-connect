@@ -1,7 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "twinfield",
+  "name": "twinfield-ai-connect",
   "displayName": "Twinfield AI Connect",
+  "version": "1.0.0",
+  "defaultEnabled": false,
   "description": "Connect your AI assistant to your Twinfield administration.",
   "author": { "name": "iWebDevelopment", "url": "https://www.iwebdevelopment.com" },
   "homepage": "https://www.iwebdevelopment.com/twinfield/ai-mcp-koppeling",

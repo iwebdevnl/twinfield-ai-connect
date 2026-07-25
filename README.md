@@ -47,7 +47,7 @@ For a legacy `mcp-remote` fallback, see `examples/claude-desktop-config.json` (o
 
 ```
 /plugin marketplace add iwebdevnl/twinfield-ai-connect
-/plugin install twinfield@iwebdevnl-twinfield
+/plugin install twinfield-ai-connect@iwebdevnl-twinfield
 /reload-plugins
 /mcp
 ```
