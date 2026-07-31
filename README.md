@@ -103,6 +103,12 @@ See [TRUST.md](TRUST.md), [PRIVACY.md](PRIVACY.md), and [SECURITY.md](SECURITY.m
 
 Not available through the Twinfield API: deleting posted (final) transactions or attaching documents to a booking. Provisional entries can still be corrected.
 
+## License
+
+The files in this repository are MIT licensed (see [LICENSE](LICENSE)), except
+the brand material in `assets/`. The hosted service itself is proprietary and is
+not covered by that license. [NOTICE](NOTICE) sets out the exact scope.
+
 ## Support
 
 Product page: https://www.iwebdevelopment.com/twinfield/ai-mcp-koppeling
