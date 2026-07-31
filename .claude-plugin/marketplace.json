@@ -1,5 +1,6 @@
 {
   "name": "iwebdevnl-twinfield",
+  "description": "iWebDevelopment marketplace voor Twinfield AI Connect: een hosted MCP-server met commands voor Twinfield.",
   "owner": { "name": "iWebDevelopment", "email": "support@iwebdevelopment.com" },
   "plugins": [
     {
