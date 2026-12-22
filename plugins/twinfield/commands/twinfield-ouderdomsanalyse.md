@@ -1,7 +1,6 @@
 ---
 description: Ouderdomsanalyse openstaande posten uit Twinfield
 argument-hint: "[peildatum]"
-allowed-tools: ["mcp__plugin_twinfield-ai-connect_twinfield__get_started", "mcp__plugin_twinfield-ai-connect_twinfield__read_operation"]
 ---
 Roep eerst `get_started` aan. Maak een ouderdomsanalyse van de openstaande
 debiteuren: haal de openstaande posten op via `read_operation` op `OpenInvoice`,
