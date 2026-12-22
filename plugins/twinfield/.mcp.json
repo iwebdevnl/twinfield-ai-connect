@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "twinfield": {
+    "iwebdevelopment-twinfield": {
       "type": "http",
       "url": "https://mcp-twinfield.iwebdevelopment.com"
     }
